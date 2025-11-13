@@ -1,38 +1,90 @@
+/* 🌟 Style global */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* 💎 Conteneur principal */
 .App {
   text-align: center;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(15px);
+  padding: 50px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  transition: transform 0.4s ease;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.App:hover {
+  transform: translateY(-5px);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+/* 🔘 Bouton moderne */
+.toggle-button {
+  background: linear-gradient(135deg, #6c63ff, #836fff);
   color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 25px;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(108, 99, 255, 0.4);
 }
 
-.App-link {
-  color: #61dafb;
+.toggle-button:hover {
+  background: linear-gradient(135deg, #574fd6, #6c63ff);
+  transform: scale(1.05);
 }
 
-@keyframes App-logo-spin {
+/* 🧑‍💼 Carte profil */
+.profile-card {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+  display: inline-block;
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* ✨ Image profil circulaire */
+.profile-img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 4px solid #6c63ff;
+  transition: transform 0.3s ease;
+}
+
+.profile-img:hover {
+  transform: scale(1.08);
+}
+
+/* ⏱️ Timer élégant */
+.timer {
+  margin-top: 25px;
+  font-weight: 600;
+  color: #333;
+  font-size: 18px;
+}
+
+/* 🌬️ Animation d’apparition */
+@keyframes fadeIn {
   from {
-    transform: rotate(0deg);
+    opacity: 0;
+    transform: translateY(10px);
   }
   to {
-    transform: rotate(360deg);
+    opacity: 1;
+    transform: translateY(0);
   }
 }

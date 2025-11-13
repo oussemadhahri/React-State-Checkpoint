@@ -1,17 +1,24 @@
-import React from 'react';
-import ReactDOM from 'react-dom/client';
-import './index.css';
-import App from './App';
-import reportWebVitals from './reportWebVitals';
+// ✅ Importation du cœur de React
+import React from "react";
 
-const root = ReactDOM.createRoot(document.getElementById('root'));
+// ✅ Importation du module ReactDOM (point d'entrée vers le DOM)
+import ReactDOM from "react-dom/client";
+
+// ✅ Importation du composant principal de l'application
+import App from "./App";
+
+// ✅ Importation du style Bootstrap global (pour styliser les composants)
+import 'bootstrap/dist/css/bootstrap.min.css';
+
+
+// 🧩 Création de la racine React dans l'élément <div id="root"> du fichier index.html
+const root = ReactDOM.createRoot(document.getElementById("root"));
+
+// 🚀 Rendu de l'application à l'intérieur de la balise <React.StrictMode>
+// StrictMode aide à détecter les erreurs et les mauvaises pratiques pendant le développement
 root.render(
   <React.StrictMode>
+    {/* 🏠 Affichage du composant racine App (le point de départ de ton app React) */}
     <App />
   </React.StrictMode>
 );
-
-// If you want to start measuring performance in your app, pass a function
-// to log results (for example: reportWebVitals(console.log))
-// or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
-reportWebVitals();
